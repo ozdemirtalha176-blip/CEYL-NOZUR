@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <title>Ceylin 💖</title>
+  <style>
+    body {
+      background: linear-gradient(135deg, #ffd6e0, #fff0f5);
+      font-family: Arial, sans-serif;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      margin: 0;
+    }
+    .kutu {
+      background: white;
+      padding: 30px;
+      border-radius: 20px;
+      text-align: center;
+      width: 330px;
+      box-shadow: 0 15px 30px rgba(0,0,0,0.2);
+    }
+    h1 { color: #ff5c8a; }
+    p { line-height: 1.6; }
+
+    button {
+      margin: 8px;
+      padding: 10px 20px;
+      background: #ff5c8a;
+      color: white;
+      border: none;
+      border-radius: 25px;
+      cursor: pointer;
+      font-size: 15px;
+    }
+    button:hover { background: #ff3b6f; }
+
+    .ekran { display: none; }
+  </style>
+</head>
+<body>
+
+<div class="kutu">
+
+  <!-- EKRAN 1 -->
+  <div id="ekran1">
+    <h1>Ceylin 💖</h1>
+    <p>Küçük ama ciddi bir duyuruya hoş geldin…</p>
+    <button onclick="ileri(1)">Devam et 👉</button>
+  </div>
+
+  <!-- EKRAN 2 -->
+  <div id="ekran2" class="ekran">
+    <p>
+      Önce dürüst olayım:<br>
+      bazen düşünmeden konuşuyorum 🤦‍♂️<br><br>
+      Ama kalbim net → <b>sen</b>
+    </p>
+    <button onclick="ileri(2)">Hmm 🤨</button>
+  </div>
+
+  <!-- EKRAN 3 -->
+  <div id="ekran3" class="ekran">
+    <p>
+      Aşkım…<br>
+      Seni <b>çok seviyorum</b>.<br><br>
+      Seni ciddiye alıyorum<br>
+      ve duyguların benim için önemli.
+    </p>
+    <button onclick="ileri(3)">Devam 👉</button>
+  </div>
+
+  <!-- EKRAN 4 -->
+  <div id="ekran4" class="ekran">
+    <p>
+      Saçmaladıysam sebebi sevgisizlik değil…<br>
+      Fazla sevgi + az beyin 😅
+    </p>
+    <button onclick="ileri(4)">Eee?</button>
+  </div>
+
+  <!-- EKRAN 5 -->
+  <div id="ekran5" class="ekran">
+    <p>
+      Özetle;<br><br>
+      ✔ Özür dilerim<br>
+      ✔ Seni seviyorum<br>
+      ✔ Daha dikkatli olacağım<br><br>
+      Seni kaybetmek istemiyorum 💗
+    </p>
+    <button onclick="ileri(5)">Karar zamanı</button>
+  </div>
+
+  <!-- EKRAN 6 -->
+  <div id="ekran6" class="ekran">
+    <h1>Affettin mi? 🥺</h1>
+    <button onclick="affet()">Affettim ❤️</button>
+    <button onclick="affetmedim()">Affetmedim 😒</button>
+  </div>
+
+  <!-- ZORLA AFFETTİRME -->
+  <div id="ekran7" class="ekran">
+    <p>
+      Hmmm 🤔<br><br>
+      Bu seçenek şu an bakımda 😌<br>
+      Ama bak bi daha düşün…
+    </p>
+    <button onclick="zorlaAffet()">Tamam affettim 😅</button>
+  </div>
+
+  <!-- SON -->
+  <div id="ekran8" class="ekran">
+    <h1>💞 BİTTİ 💞</h1>
+    <p>
+      İşte buuu 😎<br><br>
+      Teşekkür ederim aşkım…<br>
+      söz daha dikkatliyim 💖
+    </p>
+  </div>
+
+</div>
+
+<script>
+  function ileri(n) {
+    document.getElementById("ekran" + n).style.display = "none";
+    document.getElementById("ekran" + (n+1)).style.display = "block";
+  }
+
+  function affet() {
+    document.getElementById("ekran6").style.display = "none";
+    document.getElementById("ekran8").style.display = "block";
+  }
+
+  function affetmedim() {
+    document.getElementById("ekran6").style.display = "none";
+    document.getElementById("ekran7").style.display = "block";
+  }
+
+  function zorlaAffet() {
+    document.getElementById("ekran7").style.display = "none";
+    document.getElementById("ekran8").style.display = "block";
+  }
+
+  document.getElementById("ekran1").style.display = "block";
+</script>
+
+</body>
+</html>
